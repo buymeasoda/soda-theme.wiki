@@ -30,7 +30,7 @@ Is it possible to expose configuring of font sizes for different UI sections? Fo
 
 ### Font rendering
 
-Not sure if this is even a possibility, but being able to render text with an inset style highlight would be great.
+Not sure if this is even a possibility, but being able to render text with an inset style highlight, or drop shadow would be great.
 
 ## Clarification
 
