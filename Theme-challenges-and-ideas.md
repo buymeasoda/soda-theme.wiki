@@ -53,3 +53,9 @@ Are these used by any UI components, or are the left over images?
 
     row_collapsed.png
     row_expanded.png
+
+### Quick Panel Background Right
+
+The issue of the right border of the quick panel inner_margin not rendering may be related to the size of the text in the results rows because the right border renders correctly for the same style rules on the "Command Palette". 
+
+With the typically long file paths in the quick panel search results, the result may be rendering the border outside of the hidden overflow on the right.
