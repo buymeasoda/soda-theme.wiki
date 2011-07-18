@@ -24,7 +24,7 @@ For the dropdown that appears when triggering a code completion, I'm not sure if
 
 ### Font sizing
 
-Allow configuring of font sizes for different UI sections. For example, the ability to adjust the quick panel font sizes in the results list.
+Is it possible to expose configuring of font sizes for different UI sections? For example, the ability to adjust the quick panel font sizes in the results list.
 
 ### Font rendering
 
