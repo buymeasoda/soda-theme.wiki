@@ -12,7 +12,7 @@ Some features that I'd love to see exposed via the user configuration and theme 
 
 Allow configuring a generic background image for "file" and "folder" rows in the sidebar.
 
-Would be great to be able to set a layer texture background for the sidebar entries, based on the actual file type / extension. This would enable theme designers to create icons for different file types.
+Additionally, would be great to be able to set a layer texture background for the sidebar entries, based on the actual file type / extension. This would enable theme designers to create icons for different file types.
 
 ### Sidebar animations
 
@@ -20,7 +20,7 @@ Ability to disable the sidebar animations completely or optionally configure the
 
 ### Code completion dropdown
 
-For the dropdown that appears when triggering an code completion, I'm not sure if the box background is themeable. There isn't a definition in the current Default Theme.
+For the dropdown that appears when triggering a code completion, I'm not sure if the box background is themeable. There isn't a definition in the current Default Theme.
 
 ### Font sizing
 
