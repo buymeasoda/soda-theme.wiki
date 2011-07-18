@@ -34,12 +34,6 @@ Not sure if this is even a possibility, but being able to render text with an in
 
 There were some areas that I couldn't figure out where they applied. They may be left over from earlier work, or I might have missed the associated UI components.
 
-### Popup Control
-
-What UI component is this applied to? Couldn't find it being used, but I've probably just missed the component.
-
-    "class": "popup_control"
-
 ### Unused / Unknown Images
 
 I'm not entirely sure about the following images. As noted above, the "Mark" and "Bookmark" images don't appear to be loaded from the theme, or at least, the rules aren't present in the Default Theme that point to these files.
