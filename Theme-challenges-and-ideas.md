@@ -1,0 +1,51 @@
+Some notes about current Sublime Text 2 theme challenges, potential limitations, and general theme design questions that came up while doing the initial work for the Soda Theme.
+
+## Current Theme Challenges
+
+![Soda theme questions](http://buymeasoda.github.com/soda-theme/images/dev/soda-theme-questions.png)
+
+## Additional Configuration Options
+
+Some features that I'd love to see exposed via the user configuration and theme system, or may already be available but I just don't know it yet.
+
+### Sidebar files
+
+Allow configuring a generic background image for "file" and "folder" rows in the sidebar.
+
+Would be great to be able to set a layer texture background for the sidebar entries, based on the actual file type / extension. This would enable theme designers to create icons for different file types.
+
+### Sidebar animations
+
+Ability to disable the sidebar animations completely or optionally configure them with different values (including no animation).
+
+### Font sizing
+
+Allow configuring of font sizes for different UI sections. For example, the ability to adjust the quick panel font sizes in the results list.
+
+### Font rendering
+
+Not sure if this is even a possibility, but being able to render text with an inset style highlight would be great.
+
+## Clarification
+
+There were some areas that I couldn't figure out where they applied. They may be left over from earlier work, or I might have missed the associated UI components.
+
+### Popup Control
+
+What UI component is this applied to? Couldn't find it being used, but I've probably just missed the component.
+
+    "class": "popup_control"
+
+### Unused / Unknown Images
+
+I'm not entirely sure about the following images. As noted above, the "Mark" and "Bookmark" images don't appear to be loaded from the theme, or at least, the rules aren't present in the Default Theme that point to these files.
+
+What is the difference between these two and which one is used for the "Mark" icon?
+
+    dot.png
+    circle.png
+
+Are these used by any UI components, or are the left over images?
+
+    row_collapsed.png
+    row_expanded.png
