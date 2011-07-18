@@ -2,6 +2,8 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 ## Current Theme Challenges
 
+Off all the details noted below, the one I'd desperately love to solve is the **text colour setting for the Find / Replace buttons**. I'm hoping it's just a matter of knowing the right setting class. Does one exist for styling this text?
+
 ![Soda theme questions](http://buymeasoda.github.com/soda-theme/images/dev/soda-theme-questions.png)
 
 ## Additional Configuration Options
