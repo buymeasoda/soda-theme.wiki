@@ -24,7 +24,7 @@ Ability to disable the sidebar animations completely or optionally configure the
 
 ### Font sizing
 
-Is it possible to expose configuring of font sizes for different UI sections? For example, the ability to adjust the quick panel font sizes in the results list.
+Is it possible to expose configuring of font sizes for different UI sections? For example, the ability to adjust the quick panel font sizes in the results list. Another typography setting I would like to tweak is the text tracking (space between the letters). The tracking is quite loose on the tab titles, would be good to be able to tighten it up a bit.
 
 ### Font rendering
 
