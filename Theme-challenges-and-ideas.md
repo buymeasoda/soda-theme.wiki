@@ -30,7 +30,7 @@ Not sure if this is even a possibility, but being able to render text with an in
 
 ## Clarification
 
-There were some areas that I couldn't figure out where they applied. They may be left over from earlier work, or I might have missed the associated UI components.
+There were some areas that I couldn't figure out where they applied. They may be left over artifacts from earlier  Sublime Text 1 / 2 work, or I might have missed the associated UI components.
 
 ### Unused / Unknown Images
 
