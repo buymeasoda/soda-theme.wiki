@@ -18,6 +18,10 @@ Would be great to be able to set a layer texture background for the sidebar entr
 
 Ability to disable the sidebar animations completely or optionally configure them with different values (including no animation).
 
+### Code completion dropdown
+
+For the dropdown that appears when triggering an code completion, I'm not sure if the box background is themeable. There isn't a definition in the current Default Theme.
+
 ### Font sizing
 
 Allow configuring of font sizes for different UI sections. For example, the ability to adjust the quick panel font sizes in the results list.
