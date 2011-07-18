@@ -1,0 +1,1 @@
+Coming Soon: Notes about some current Sublime Text 2 theme limitations, and general theme design questions.
