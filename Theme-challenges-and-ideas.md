@@ -1,8 +1,9 @@
-Some notes about current Sublime Text 2 theme challenges, potential limitations, and general theme design questions that came up while doing the initial work for the Soda Theme.
+Some notes about current Sublime Text 2 theme challenges, potential limitations, and general theme design questions that have come up while doing the work for the Soda Theme.
 
 ## Current Theme Challenges
 
-Off all the details noted below, the one I'd desperately love to solve is the **text colour setting for the Find / Replace buttons**. I'm hoping it's just a matter of knowing the right setting class. Does one exist for styling this text?
+> Off all the details noted below, the one I'd desperately love to solve is the **text colour setting for the Find / Replace buttons**. I'm hoping it's just a matter of knowing the right setting class. Does one exist for styling this text?
+**DONE**
 
 The second biggest thing I'd like to fix is the **"Bookmark" and "Mark" icons** not being referenced or knowing the theme rules to manually specify them.
 
@@ -14,17 +15,15 @@ Some features that I'd love to see exposed via the user configuration and theme 
 
 ### Sidebar files
 
-Allow configuring a generic background image for "file" and "folder" rows in the sidebar.
-
-Additionally, would be great to be able to set a layer texture background for the sidebar entries, based on the actual file type / extension. This would enable theme designers to create icons for different file types.
+Allow setting background images for "file" and "folder" rows in the sidebar.
 
 ### Sidebar animations
 
-Ability to disable the sidebar animations completely or optionally configure them with different values (including no animation).
+Ability to disable the sidebar animations.
 
 ### Font sizing
 
-Is it possible to expose configuring of font sizes for different UI sections? For example, the ability to adjust the quick panel font sizes in the results list.
+> Is it possible to expose configuring of font sizes for different UI sections? For example, the ability to adjust the quick panel font sizes in the results list. **DONE**
 
 ### Font rendering
 
