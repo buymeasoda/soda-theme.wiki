@@ -9,6 +9,10 @@ The second biggest thing I'd like to fix is the **"Bookmark" and "Mark" icons** 
 
 ![Soda theme questions](http://buymeasoda.github.com/soda-theme/images/dev/soda-theme-questions.png)
 
+![Text background colour](http://buymeasoda.github.com/soda-theme/images/dev/text-background-colour.png?v=1)
+
+![Text field colours](http://buymeasoda.github.com/soda-theme/images/dev/text-field-colours.png)
+
 ## Additional Configuration Options
 
 Some features that I'd love to see exposed via the user configuration and theme system, or may already be available but I just don't know it yet.
