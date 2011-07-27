@@ -1,9 +1,10 @@
 # Soda Theme Wiki
 
-## UPDATE: Theme folder location changed
+## PLEASE NOTE: Theme folder location moved from "Packages/User" to "Packages"
 
-PLEASE NOTE: The theme has now been updated to work when placed inside the **Packages** folder instead of inside **Packages/User**. If you have cloned the theme into the User folder, you will see a broken theme (with red backgrounds) on the next `git pull`. To correct this issue, move the `Theme - Soda` folder from inside User to inside Packages.
+The theme has now been updated to work when placed inside the **Packages** folder instead of inside **Packages/User**. If you have cloned the theme into the User folder, you will see a broken theme (with red backgrounds) on the next git pull. To correct this issue, move the Theme - Soda folder from inside User to inside Packages.
 
+See [GitHub: Theme location issue](https://github.com/buymeasoda/soda-theme/issues/10) and [Sublime Forum: Theme location discussion](http://www.sublimetext.com/forum/viewtopic.php?f=2&t=2471&start=50#p11550) for more details.
 ## General Information
 
 Welcome to the Soda Theme wiki.
