@@ -2,8 +2,7 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 ## Current Theme Challenges
 
-> Off all the details noted below, the one I'd desperately love to solve is the **text colour setting for the Find / Replace buttons**. I'm hoping it's just a matter of knowing the right setting class. Does one exist for styling this text?
-**DONE**
+> **DONE** Off all the details noted below, the one I'd desperately love to solve is the **text colour setting for the Find / Replace buttons**. I'm hoping it's just a matter of knowing the right setting class. Does one exist for styling this text?
 
 The second biggest thing I'd like to fix is the **"Bookmark" and "Mark" icons** not being referenced or knowing the theme rules to manually specify them.
 
@@ -29,11 +28,11 @@ Ability to disable the sidebar animations.
 
 ### Font sizing
 
-> Is it possible to expose configuring of font sizes for different UI sections? For example, the ability to adjust the quick panel font sizes in the results list. **DONE**
+> **DONE** Is it possible to expose configuring of font sizes for different UI sections? For example, the ability to adjust the quick panel font sizes in the results list.
 
 ### Font rendering
 
-Not sure if this is even a possibility, but being able to selectively specify text rendering with an inset style highlight, or drop shadow would be great.
+> **DONE** Not sure if this is even a possibility, but being able to selectively specify text rendering with an inset style highlight, or drop shadow would be great.
 
 ## Clarification
 
