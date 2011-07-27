@@ -1,6 +1,6 @@
 # Soda Theme Wiki
 
-## PLEASE NOTE: Theme folder location moved from "Packages/User" to "Packages"
+## PLEASE NOTE: Theme folder location has now been relocated from "Packages/User" to "Packages" in the latest update
 
 The theme has now been updated to work when placed inside the **Packages** folder instead of inside **Packages/User**. If you have cloned the theme into the User folder, you will see a broken theme (with red backgrounds) on the next git pull. To correct this issue, move the Theme - Soda folder from inside User to inside Packages.
 
