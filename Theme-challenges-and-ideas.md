@@ -2,7 +2,7 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 ## Current Theme Challenges
 
-> **DONE** Off all the details noted below, the one I'd desperately love to solve is the **text colour setting for the Find / Replace buttons**. I'm hoping it's just a matter of knowing the right setting class. Does one exist for styling this text?
+> **DONE** Of all the details noted below, the one I'd desperately love to solve is the **text colour setting for the Find / Replace buttons**. I'm hoping it's just a matter of knowing the right setting class. Does one exist for styling this text?
 
 The second biggest thing I'd like to fix is the **"Bookmark" and "Mark" icons** not being referenced or knowing the theme rules to manually specify them.
 
