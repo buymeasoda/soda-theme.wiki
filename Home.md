@@ -4,13 +4,13 @@ Dark and light custom UI themes for Sublime Text 2.
 
 ## Development
 
-Soda theme is designed to work with the latest [development build](http://www.sublimetext.com/dev) of Sublime Text 2. ST2 dev builds move quickly and changes can occur with the theme API between releases, so there may be occassions where the theme doesn't quite work with a brand new dev release.
+Soda theme is designed to work with the latest [development build](http://www.sublimetext.com/dev) of Sublime Text 2. ST2 dev builds move quickly and Jon is still making changes to the core ST2 beta theme API between releases, so there may be occassions where the theme temporarily doesn't quite work with a brand new dev release.
 
 A summary of the current challenges or limitations that are affecting Soda theme development can be found on the [Theme Challenges and ideas](https://github.com/buymeasoda/soda-theme/wiki/Theme-challenges-and-ideas) page.
 
 * [Theme Challenges and ideas](https://github.com/buymeasoda/soda-theme/wiki/Theme-challenges-and-ideas)
 
-## Release Notes
+## Theme Folder Location
 
 PLEASE NOTE: In a recent update, the Soda theme folder location was moved to "Packages".
 
