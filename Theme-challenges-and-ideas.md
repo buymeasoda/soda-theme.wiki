@@ -10,6 +10,10 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 ![Button artifact](http://buymeasoda.github.com/soda-theme/images/dev/single-button-artifact.png)
 
+### Text field overflow
+
+![Text field overflow](http://buymeasoda.github.com/soda-theme/images/dev/text-field-issue.png)
+
 ### Text backgrounds
 
 ![Text background colour](http://buymeasoda.github.com/soda-theme/images/dev/text-background-colour.png?v=1)
