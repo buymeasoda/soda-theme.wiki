@@ -2,15 +2,15 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 ## Current Theme Challenges
 
-> **DONE** Of all the details noted below, the one I'd desperately love to solve is the **text colour setting for the Find / Replace buttons**. I'm hoping it's just a matter of knowing the right setting class. Does one exist for styling this text?
+> **DONE (Build: 2084)** Of all the details noted below, the one I'd desperately love to solve is the **text colour setting for the Find / Replace buttons**. I'm hoping it's just a matter of knowing the right setting class. Does one exist for styling this text?
 
 The second biggest thing I'd like to fix is the **"Bookmark" and "Mark" icons** not being referenced or knowing the theme rules to manually specify them.
 
-![Soda theme questions](http://buymeasoda.github.com/soda-theme/images/dev/soda-theme-questions.png)
+![Soda theme questions](http://buymeasoda.github.com/soda-theme/images/dev/soda-theme-questions.png?v=1)
 
 ![Text background colour](http://buymeasoda.github.com/soda-theme/images/dev/text-background-colour.png?v=1)
 
-![Text field colours](http://buymeasoda.github.com/soda-theme/images/dev/text-field-colours.png)
+![Text field colours](http://buymeasoda.github.com/soda-theme/images/dev/text-field-colours.png?v=1)
 
 ![Button artifact](http://buymeasoda.github.com/soda-theme/images/dev/single-button-artifact.png)
 
@@ -28,11 +28,11 @@ Ability to disable the sidebar animations.
 
 ### Font sizing
 
-> **DONE** Is it possible to expose configuring of font sizes for different UI sections? For example, the ability to adjust the quick panel font sizes in the results list.
+> **DONE (Build: 2084)** Is it possible to expose configuring of font sizes for different UI sections? For example, the ability to adjust the quick panel font sizes in the results list.
 
 ### Font rendering
 
-> **DONE** Not sure if this is even a possibility, but being able to selectively specify text rendering with an inset style highlight, or drop shadow would be great.
+> **DONE (Build: 2087)** Not sure if this is even a possibility, but being able to selectively specify text rendering with an inset style highlight, or drop shadow would be great.
 
 ## Clarification
 
