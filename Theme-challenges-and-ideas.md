@@ -6,10 +6,6 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 ![Quick panel issues](http://buymeasoda.github.com/soda-theme/images/dev/quick-panel-issues.png)
 
-### Search panel
-
-![Button artifact](http://buymeasoda.github.com/soda-theme/images/dev/single-button-artifact.png)
-
 ### Text field overflow
 
 ![Text field overflow](http://buymeasoda.github.com/soda-theme/images/dev/text-field-issue.png)
@@ -17,6 +13,10 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 ### Text backgrounds
 
 ![Text background colour](http://buymeasoda.github.com/soda-theme/images/dev/text-background-colour.png?v=1)
+
+### Search panel
+
+![Button artifact](http://buymeasoda.github.com/soda-theme/images/dev/single-button-artifact.png?v=1)
 
 ### Text field colours
 
