@@ -6,9 +6,9 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 ![Quick panel issues](http://buymeasoda.github.com/soda-theme/images/dev/quick-panel-issues.png)
 
-### General
+### Gutter icons
 
-![Soda theme questions](http://buymeasoda.github.com/soda-theme/images/dev/soda-theme-questions.png?v=1)
+![Gutter icons](http://buymeasoda.github.com/soda-theme/images/dev/gutter-icons.png)
 
 ### Text backgrounds
 
@@ -25,6 +25,10 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 ### Text field colours
 
 ![Text field colours](http://buymeasoda.github.com/soda-theme/images/dev/text-field-colours.png?v=1)
+
+### General
+
+![Soda theme questions](http://buymeasoda.github.com/soda-theme/images/dev/soda-theme-questions.png?v=1)
 
 ## Customisation Options
 
