@@ -8,7 +8,7 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 ### Text field overflow
 
-![Text field overflow](http://buymeasoda.github.com/soda-theme/images/dev/text-field-issue.png)
+![Text field overflow](http://buymeasoda.github.com/soda-theme/images/dev/text-field-issue.png?v=1)
 
 ### Text backgrounds
 
