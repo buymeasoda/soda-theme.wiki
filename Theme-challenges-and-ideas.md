@@ -48,6 +48,18 @@ Are these used by any UI components, or are the left over images?
 
 ## Completed Theme Challenges
 
+### Fonts
+
+> **DONE FOR SOME UI FONTS (Build: 2084)** Is it possible to expose configuring of font sizes for different UI sections? For example, the ability to adjust the quick panel font sizes in the results list.
+
+> **DONE FOR SOME UI FONTS (Build: 2087)** Not sure if this is even a possibility, but being able to selectively specify text rendering with an inset style highlight, or drop shadow would be great.
+
+> **DONE (Build: 2112)** Ability to disable the sidebar animations.
+
+### Find / Replace Labels
+
+> **DONE (Build: 2084)** The label text for the **Find / Replace buttons** is fixed to white and can't be changed via the theme API.
+
 ### General
 
 ![Soda theme questions](http://buymeasoda.github.com/soda-theme/images/dev/soda-theme-questions.png?v=1)
@@ -63,15 +75,3 @@ Are these used by any UI components, or are the left over images?
 ### Text field colours
 
 ![Text field colours](http://buymeasoda.github.com/soda-theme/images/dev/text-field-colours.png?v=1)
-
-### Fonts
-
-> **DONE FOR SOME UI FONTS (Build: 2084)** Is it possible to expose configuring of font sizes for different UI sections? For example, the ability to adjust the quick panel font sizes in the results list.
-
-> **DONE FOR SOME UI FONTS (Build: 2087)** Not sure if this is even a possibility, but being able to selectively specify text rendering with an inset style highlight, or drop shadow would be great.
-
-> **DONE (Build: 2112)** Ability to disable the sidebar animations.
-
-### Find / Replace Labels
-
-> **DONE (Build: 2084)** The label text for the **Find / Replace buttons** is fixed to white and can't be changed via the theme API.
