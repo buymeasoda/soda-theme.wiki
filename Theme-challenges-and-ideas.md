@@ -20,7 +20,7 @@ Background colours appear behind label text for tabs and code completion menu.
 
 ![Text background colour](http://buymeasoda.github.com/soda-theme/images/dev/text-background-colour.png?v=1)
 
-### Sidebar
+### Sidebar File / Folder icons
 
 Is it possible to allow the file and folder rows in the sidebar to have a background images configurable via the theme? This would allow the sidebar entries to be styled with icons.
 
