@@ -20,15 +20,11 @@ Background colours appear behind label text for tabs and code completion menu.
 
 ![Text background colour](http://buymeasoda.github.com/soda-theme/images/dev/text-background-colour.png?v=1)
 
-## Customisation Options
-
-Here are some features that I'd love to see exposed via the user configuration and theme system, or may already be available but I just don't know it yet.
-
 ### Sidebar
 
-Allow setting background images for "file" and "folder" rows in the sidebar.
+Is it possible to allow the file and folder rows in the sidebar to have a background images configurable via the theme? This would allow the sidebar entries to be styled with icons.
 
-## Clarifications
+## Theme Clarifications
 
 There were some areas that I couldn't figure out where they applied. They may be left over artifacts from earlier  Sublime Text 1 / 2 work, or I might have missed the associated UI components.
 
