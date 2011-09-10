@@ -2,13 +2,15 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 ## Current Theme Challenges
 
-### Quick panel
+### Bookmark, Mark and Code Folding icon customisation
 
-![Quick panel issues](http://buymeasoda.github.com/soda-theme/images/dev/quick-panel-issues.png)
-
-### Gutter icons
+The **Bookmark, Mark and Code Folding icons** seem to have hard coded path references to the image assets located in the Default Theme folder. There doesn't appear to be theme API rules to alter this, so at this stage the Bookmark, Mark and Code Folding icons don't appear to be theme able.
 
 ![Gutter icons](http://buymeasoda.github.com/soda-theme/images/dev/gutter-icons.png)
+
+### Quick panel rendering
+
+![Quick panel issues](http://buymeasoda.github.com/soda-theme/images/dev/quick-panel-issues.png)
 
 ### Text backgrounds
 
@@ -34,15 +36,11 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 Here are some features that I'd love to see exposed via the user configuration and theme system, or may already be available but I just don't know it yet.
 
-### Bookmark and Mark icons
-
-The **Bookmark and Mark icons** seem to have hard coded path references to the image assets located in the Default Theme folder. There also doesn't appear to be theme API rules to alter this, so at this stage the Bookmark and Mark icons might not be themeable.
-
 ### Sidebar
 
 Allow setting background images for "file" and "folder" rows in the sidebar.
 
-Ability to disable the sidebar animations.
+> **DONE (Build: 2112)** Ability to disable the sidebar animations.
 
 ### Find / Replace Labels
 
