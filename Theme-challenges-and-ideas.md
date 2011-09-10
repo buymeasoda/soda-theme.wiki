@@ -16,6 +16,8 @@ There is a rendering issue with the quick panel row background when showing long
 
 ### Text backgrounds
 
+Background colours appear behind label text for tabs and code completion menu.
+
 ![Text background colour](http://buymeasoda.github.com/soda-theme/images/dev/text-background-colour.png?v=1)
 
 ## Customisation Options
