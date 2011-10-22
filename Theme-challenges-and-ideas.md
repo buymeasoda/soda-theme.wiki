@@ -6,6 +6,12 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 The **Bookmark and Mark icons** seem to have hard coded path references to the image assets located in the Default Theme folder. There doesn't appear to be theme API rules to alter this, so at this stage the Bookmark and Mark icons don't appear to be themeable.
 
+### Dirty file indicator dot
+
+Can the inline dot / dirty file indicator be disabled by a theme? Because of the custom dirty file indicator in Soda Theme, there is a "dot double up".
+
+![Dirty file indicator](http://buymeasoda.github.com/soda-theme/images/dev/dirty-file-indicator.png)
+
 ![Gutter icons](http://buymeasoda.github.com/soda-theme/images/dev/gutter-icons.png)
 
 ### Quick panel rendering
