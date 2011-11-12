@@ -20,12 +20,6 @@ There is a rendering issue with the quick panel row background when showing long
 
 ![Quick panel issues](http://buymeasoda.github.com/soda-theme/images/dev/quick-panel-issues.png)
 
-### Text backgrounds
-
-Background colours appear behind label text for tabs and code completion menu.
-
-![Text background colour](http://buymeasoda.github.com/soda-theme/images/dev/text-background-colour.png?v=1)
-
 ### Sidebar File / Folder icons
 
 Is it possible to allow the file and folder rows in the sidebar to have a background images configurable via the theme? This would allow the sidebar entries to be styled with icons.
@@ -43,11 +37,6 @@ What is the difference between these two and which one is used for the "Mark" ic
     dot.png
     circle.png
 
-Are these used by any UI components, or are the left over images?
-
-    row_collapsed.png
-    row_expanded.png
-
 ## Completed Theme Challenges
 
 ### Fonts
@@ -62,9 +51,20 @@ Are these used by any UI components, or are the left over images?
 
 > **DONE (Build: 2084)** The label text for the **Find / Replace buttons** is fixed to white and can't be changed via the theme API.
 
+> **DONE (Files removed)** Are these used by any UI components, or are the left over images?
+
+    row_collapsed.png
+    row_expanded.png
+
 ### General
 
 ![Soda theme questions](http://buymeasoda.github.com/soda-theme/images/dev/soda-theme-questions.png?v=1)
+
+### Text backgrounds
+
+> **DONE (Build: 2141)** Background colours appear behind label text for tabs and code completion menu.
+
+![Text background colour](http://buymeasoda.github.com/soda-theme/images/dev/text-background-colour.png?v=2)
 
 ### Text field overflow
 
