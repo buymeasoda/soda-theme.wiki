@@ -8,12 +8,6 @@ The **Bookmark and Mark icons** seem to have hard coded path references to the i
 
 ![Gutter icons](http://buymeasoda.github.com/soda-theme/images/dev/gutter-icons.png)
 
-### Dirty file indicator dot
-
-Can the inline dot / dirty file indicator be disabled by a theme? Because of the custom dirty file indicator in Soda Theme, there is a "dot double up".
-
-![Dirty file indicator](http://buymeasoda.github.com/soda-theme/images/dev/dirty-file-indicator.png)
-
 ### Quick panel rendering
 
 There is a rendering issue with the quick panel row background when showing long result text.
@@ -46,6 +40,12 @@ What is the difference between these two and which one is used for the "Mark" ic
 > **DONE FOR SOME UI FONTS (Build: 2087)** Not sure if this is even a possibility, but being able to selectively specify text rendering with an inset style highlight, or drop shadow would be great.
 
 > **DONE (Build: 2112)** Ability to disable the sidebar animations.
+
+### Dirty file indicator dot
+
+> **DONE (Build: 2144)** Can the inline dot / dirty file indicator be disabled by a theme? Because of the custom dirty file indicator in Soda Theme, there is a "dot double up".
+
+![Dirty file indicator](http://buymeasoda.github.com/soda-theme/images/dev/dirty-file-indicator.png?v=1)
 
 ### Find / Replace Labels
 
