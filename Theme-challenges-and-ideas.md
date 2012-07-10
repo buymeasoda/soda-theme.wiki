@@ -6,7 +6,7 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 The **Bookmark and Mark icons** seem to have hard coded path references to the image assets located in the Default Theme folder. There doesn't appear to be theme API rules to alter this, so at this stage the Bookmark and Mark icons don't appear to be themeable.
 
-![Gutter icons](http://buymeasoda.github.com/soda-theme/images/dev/gutter-icons.png)
+![Gutter icons](http://buymeasoda.github.com/soda-theme/images/dev/gutter-icons.png?v=1)
 
 ### Sidebar File / Folder icons
 
