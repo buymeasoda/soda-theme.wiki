@@ -8,12 +8,6 @@ The **Bookmark and Mark icons** seem to have hard coded path references to the i
 
 ![Gutter icons](http://buymeasoda.github.com/soda-theme/images/dev/gutter-icons.png)
 
-### Quick panel rendering
-
-There is a rendering issue with the quick panel row background when showing long result text.
-
-![Quick panel issues](http://buymeasoda.github.com/soda-theme/images/dev/quick-panel-issues.png)
-
 ### Sidebar File / Folder icons
 
 Is it possible to allow the file and folder rows in the sidebar to have a background images configurable via the theme? This would allow the sidebar entries to be styled with icons.
@@ -32,6 +26,12 @@ What is the difference between these two and which one is used for the "Mark" ic
     circle.png
 
 ## Completed Theme Challenges
+
+### Quick panel rendering
+
+> **DONE** There is a rendering issue with the quick panel row background when showing long result text.
+
+![Quick panel issues](http://buymeasoda.github.com/soda-theme/images/dev/quick-panel-issues.png?v=1)
 
 ### Fonts
 
@@ -58,7 +58,7 @@ What is the difference between these two and which one is used for the "Mark" ic
 
 ### General
 
-![Soda theme questions](http://buymeasoda.github.com/soda-theme/images/dev/soda-theme-questions.png?v=1)
+![Soda theme questions](http://buymeasoda.github.com/soda-theme/images/dev/soda-theme-questions.png?v=2)
 
 ### Text backgrounds
 
