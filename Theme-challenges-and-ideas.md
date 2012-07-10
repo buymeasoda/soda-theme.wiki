@@ -2,6 +2,10 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 ## Current Theme Challenges
 
+### Retina UI tab display while dragging
+
+![Retina tabs issues](http://buymeasoda.github.com/soda-theme/images/dev/retina-issue.png)
+
 ### Bookmark, Mark and Code Fold icon customisation
 
 The **Bookmark, Mark and Code Fold icons** seem to have hard coded path references to the image assets located in the Default Theme folder. There doesn't appear to be theme API rules to alter this, so at this stage the Bookmark, Mark and Code Fold icons don't appear to be themeable.
