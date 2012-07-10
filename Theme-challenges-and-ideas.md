@@ -2,9 +2,9 @@ Some notes about current Sublime Text 2 theme challenges, potential limitations,
 
 ## Current Theme Challenges
 
-### Bookmark and Mark icon customisation
+### Bookmark, Mark and Code Fold icon customisation
 
-The **Bookmark and Mark icons** seem to have hard coded path references to the image assets located in the Default Theme folder. There doesn't appear to be theme API rules to alter this, so at this stage the Bookmark and Mark icons don't appear to be themeable.
+The **Bookmark, Mark and Code Fold icons** seem to have hard coded path references to the image assets located in the Default Theme folder. There doesn't appear to be theme API rules to alter this, so at this stage the Bookmark, Mark and Code Fold icons don't appear to be themeable.
 
 ![Gutter icons](http://buymeasoda.github.com/soda-theme/images/dev/gutter-icons.png?v=1)
 
