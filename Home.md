@@ -8,7 +8,7 @@ If you have theme display issues or see red backgrounds, take a look at the [tro
 
 ## Theme Customisation
 
-Sublime Text makes it easy to extend and customise an existing theme without the need to duplicate or modify the original theme files. If you'd like to tweak Soda Theme, take a look that the [theme customisation](Theme-customisation) page.
+Sublime Text makes it easy to extend and customise an existing theme without the need to duplicate or modify the original theme files. If you'd like to tweak Soda Theme, take a look that the [theme customisation](wiki/Theme-customisation) page.
 
 ## Application Requirements
 
@@ -16,4 +16,4 @@ Soda theme is designed to work with the latest [development build](http://www.su
 
 ## Theme Development
 
-A summary of the current challenges or limitations that are affecting Soda Theme development can be found on the [theme Challenges and ideas](Theme-challenges-and-ideas) page.
+A summary of the current challenges or limitations that are affecting Soda Theme development can be found on the [theme Challenges and ideas](wiki/Theme-challenges-and-ideas) page.
