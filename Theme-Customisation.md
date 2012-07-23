@@ -66,25 +66,29 @@ Another theme feature that isn't in the core of Soda Theme, but could easily be 
 
 #### Blue Modifed Tabs
 
-To colour modified tab labels blue, add the following to your user theme file:
+To colour modified tab labels blue for Soda Dark, add the following to your user theme file:
 
     {
         "class": "tab_label",
         "settings": ["highlight_modified_tabs"],
         "parents": [{"class": "tab_control", "attributes": ["dirty"]}],
-        "fg": [20, 100, 220]
+        "fg": [120, 170, 250]
     }
+
+To do a similar customisation for Soda Light, use the colour `"fg": [20, 100, 220]`.
 
 #### Red Modifed Tabs
 
-Or if you prefer red modified tab labels, you could use:
+Or if you prefer red modified tab labels for Soda Dark, you could use:
 
     {
         "class": "tab_label",
         "settings": ["highlight_modified_tabs"],
         "parents": [{"class": "tab_control", "attributes": ["dirty"]}],
-        "fg": [220, 0, 0]
+        "fg": [245, 100, 90]
     }
+
+To do a similar customisation for Soda Light, use the colour `"fg": [220, 30, 15]`.
 
 ## Share Your Customisations
 
