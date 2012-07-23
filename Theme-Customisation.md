@@ -16,15 +16,23 @@ From this point, any valid theme rules you place in this file will automatically
 
 Changes contained in user theme files are applied after the base theme file has been processed. This allows you to tweak existing theme attributes, override default values or introduce new styles into the base theme.
 
-Theme files use a JSON style structure to organise rules and settings. At a minimum, the file requires an outer array wrapper to contain the rules.
+Theme files use a JSON like structure to organise rules and settings. At a minimum, the file requires an outer array wrapper to contain the set of rules.
+
+Theme sections are grouped within brace blocks `{}` and defined by the `class` property. Rules within each section are configured using comma separated key / value assignments.
 
 ### Basic User Theme Structure
 
     [
-        // Customised theme rules
+        {
+            "class": "name_of_theme_component",
+            "configurable_property": "desired_value",
+            "anoter_property": "desired_value"
+        },
+        {
+            "class": "another_theme_component",
+            "configurable_property": "desired_value"
+        }
     ]
-
-Theme sections are grouped within brace blocks `{}` and configured via the `class` property. Rules within each section are defined using comma separated key / value assignments.
 
 ### User Theme Example
 
@@ -34,34 +42,46 @@ For example, some people prefer short tabs to minimise their screen real estate,
 
 Let's make the square tabs as small as they can be while still looking good:
 
-    [
-        {
-            "class": "tabset_control",
-            "tab_height": 20
-        }
-    ]
+    {
+        "class": "tabset_control",
+        "tab_height": 20
+    }
 
 Alternatively, if you prefer taller square tabs, we can easily do that too:
 
-    [
-        {
-            "class": "tabset_control",
-            "tab_height": 35
-        }
-    ]
+    {
+        "class": "tabset_control",
+        "tab_height": 35
+    }
 
 These example values would be slightly different for the classic tabs as those have additional margins around the tabs.
 
 An example of shrinking the classic tabs where we also reduce the tab bar margin would look something like:
 
-    [
-        {
-            "class": "tabset_control",
-            "settings": ["soda_classic_tabs"],
-            "content_margin": [3, 0, 3, 3],
-            "tab_height": 23
-        }
-    ]
+    {
+        "class": "tabset_control",
+        "settings": ["soda_classic_tabs"],
+        "content_margin": [3, 0, 3, 3],
+        "tab_height": 23
+    }
+
+Another theme feature that isn't in the core of Soda Theme but could quickly be added to a user theme is the colouring of tab label text to a distinct colour when there are unsaved changes.
+
+To colour dirty tab labels with a distinctive blue colour, add the following to your user theme file:
+
+    {
+        "class": "tab_label",
+        "parents": [{"class": "tab_control", "attributes": ["dirty"]}],
+        "fg": [20, 100, 220]
+    }
+
+Or if you prefer your dirty tabs to have red labels, you could use:
+
+    {
+        "class": "tab_label",
+        "parents": [{"class": "tab_control", "attributes": ["dirty"]}],
+        "fg": [220, 0, 0]
+    }
 
 ## Share Your Customisations
 
