@@ -70,6 +70,7 @@ To colour modified tab labels blue, add the following to your user theme file:
 
     {
         "class": "tab_label",
+        "settings": ["highlight_modified_tabs"],
         "parents": [{"class": "tab_control", "attributes": ["dirty"]}],
         "fg": [20, 100, 220]
     }
@@ -80,6 +81,7 @@ Or if you prefer red modified tab labels, you could use:
 
     {
         "class": "tab_label",
+        "settings": ["highlight_modified_tabs"],
         "parents": [{"class": "tab_control", "attributes": ["dirty"]}],
         "fg": [220, 0, 0]
     }
