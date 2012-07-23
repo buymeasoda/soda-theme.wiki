@@ -1,18 +1,27 @@
-PLEASE NOTE: In a previous update, the Soda theme folder location was moved to `Packages` from `Packages/User`.
+# Help and Support
 
-In my initial research, I concluded that the `Packages/User` folder was the correct location for custom themes, but after talking with the forum members and Jon, this turns out to be incorrect, so the theme has been moved to `Packages` which is the correct, canonical location for themes.
+## Entire Theme Displays Red
 
-If you were an early adopter and had cloned the theme into the `Packages/User` folder, when you update to the version that expects the theme folder to be in `Packages`, you will temporarily experience a broken theme with red backgrounds. 
+If you have copied the Soda Theme folder to the wrong location, the theme will not be able to load its assets and you will see red backgrounds for all components.
 
-The fix is simple, to correct the issue:
+To fix this issue, make sure the theme located inside the Sublime Text `Packages` directory with the correct folder name. You can find the `Packages` directory by using the menu item `Preferences -> Browse Packages...`.
 
-1. [Watch this video](http://www.youtube.com/watch?v=vKj4upY1VYI) (it describes the situation better than I ever could)
-2. Move the `Theme - Soda` folder to `Packages`
-
-Now that the correct location for themes has been locked in, the issue won't occur again.
-
-See [GitHub: Theme location issue](https://github.com/buymeasoda/soda-theme/issues/10) and [Sublime Forum: Theme location discussion](http://www.sublimetext.com/forum/viewtopic.php?f=2&t=2471&start=50#p11550) for more details.
-
-For the curious, the red occurs when Sublime Text 2 is not able to correctly locate and load the theme assets. An incorrectly located theme will look something like the following screenshot:
+### Screenshot of incorrectly located theme
 
 ![Broken theme](http://buymeasoda.github.com/soda-theme/images/dev/broken-theme.png)
+
+## Some Components Display Red
+
+During theme upgrades, if a theme asset has changed names or was moved (or removed), it is possible that Sublime Text's dynamic theme reloading may not pick up the change cleanly and consider the asset missing.
+
+In those cases you would see a red background for just the affected components.
+
+To correct this issue, you need to "force refresh" the theme. The simplest way to do that is to shut down Sublime Text and then restart it, which will work in most circumstances.
+
+If that still doesn't correct the asset references issue, another technique that will flush the theme is to deactivate, then reactivate the theme and restart Sublime.
+
+## Changing Theme Causes Rendering Issues
+
+When you change your theme, Sublime Text does its best to dynamically load and apply the new theme. There are many cases where theme backgrounds may not be redrawn fully or updated correctly via the dynamic reload mechanism.
+
+The simplest way to ensure that a theme is rendered properly, or to correct any visual artifacts after changing a theme reference is to shut down and restart sublime after making a theme change.
