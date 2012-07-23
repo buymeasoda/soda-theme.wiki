@@ -4,7 +4,7 @@ Dark and light custom UI themes for Sublime Text 2.
 
 ## Troubleshooting
 
-If you have theme display issues or see red backgrounds, take a look at the [troubleshooting](Troubleshooting) page.
+If you have theme display issues or see red backgrounds, take a look at the [troubleshooting](wiki/Troubleshooting) page.
 
 ## Theme Customisation
 
