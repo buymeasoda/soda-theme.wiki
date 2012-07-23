@@ -28,7 +28,7 @@ The following psuedo code represents the basic structure of a user theme file:
         {
             "class": "name_of_theme_component",
             "configurable_property": "desired_value",
-            "anoter_property": "desired_value"
+            "another_property": "desired_value"
         },
         {
             "class": "another_theme_component",
@@ -40,9 +40,9 @@ The following psuedo code represents the basic structure of a user theme file:
 
 Below are some examples of the types of quick tweaks that can be applied with a user theme.
 
-For our first example, we will change the height of the UI tabs.
+For our first example, we will change the height of the UI tabs. Some people prefer short tabs to minimise their screen real estate, while others like tall tabs to improve usability with the mouse.
 
-While some people prefer short tabs to minimise their screen real estate, others like tall tabs to improve usability with the mouse. A user theme customisation is a great way to adjust this element, and is much simpler than creating or maintaining a complete theme.
+A user theme is a great way to adjust this element, and is much simpler than creating or maintaining a complete theme.
 
 #### Short Tabs
 
@@ -86,7 +86,7 @@ Or if you prefer red modified tab labels, you could use:
 
 ## Share Your Customisations
 
-Please continue to make suggestions, raise tickets and send a pull requests for any changes that you feel would be beneficial to the majority of users so they can be added to the core of Soda Theme.
+Please continue to make suggestions, raise tickets and send pull requests for any changes that you feel would be beneficial to the majority of users so they can be added to the core of Soda Theme.
 
 However, if your customisation appeals to a smaller sub-set of users, the user theme feature is a convenient way to tweak aspects of Soda Theme for your installation without relying on the code changing in the main line. It is also a great way to share your changes with other users to help them adjust their own setup.
 
