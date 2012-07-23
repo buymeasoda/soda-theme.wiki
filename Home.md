@@ -4,7 +4,7 @@ Dark and light custom UI themes for Sublime Text 2.
 
 ## Troubleshooting
 
-If you have theme display issues or see red backgrounds, take a look at the [troubleshooting](wiki/Troubleshooting) page.
+If you have theme display issues such as red backgrounds appearing, take a look at the [troubleshooting](wiki/Troubleshooting) page.
 
 ## Theme Customisation
 
@@ -16,4 +16,4 @@ Soda theme is designed to work with the latest [development build](http://www.su
 
 ## Theme Development
 
-A summary of the current challenges or limitations that are affecting Soda Theme development can be found on the [theme Challenges and ideas](wiki/Theme-challenges-and-ideas) page.
+A summary of the current challenges or limitations that are affecting Soda Theme development can be found on the [theme challenges and ideas](wiki/Theme-challenges-and-ideas) page.

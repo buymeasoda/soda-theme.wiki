@@ -1,4 +1,6 @@
-# Help and Support
+# Troubleshooting
+
+Below are some common troubleshooting steps if you are experiencing display problems when applying a new theme.
 
 ## Entire Theme Displays Red
 
@@ -6,7 +8,7 @@ If you have copied the Soda Theme folder to the wrong location, the theme will n
 
 To fix this issue, make sure the theme located inside the Sublime Text `Packages` directory with the correct folder name. You can find the `Packages` directory by using the menu item `Preferences -> Browse Packages...`.
 
-### Screenshot of incorrectly located theme
+An incorrectly loaded theme will look similar to the screenshot below:
 
 ![Broken theme](http://buymeasoda.github.com/soda-theme/images/dev/broken-theme.png)
 
