@@ -6,9 +6,9 @@ When you change or update your theme, Sublime Text does its best to dynamically 
 
 If during this process, Sublime Text has trouble cleanly reloading assets or updating the UI parameters to the new theme settings, you may see visual rendering artefacts where theme backgrounds are not redrawn or updated correctly via the dynamic reload mechanism.
 
-After changing or updating a UI theme, the simplest way to ensure the theme is applied properly, is to shut down and restart Sublime Text 2.
-
 Below are some common examples and troubleshooting steps if you are experiencing display problems when applying or updating a theme.
+
+**After changing or updating a UI theme, the simplest way to ensure the theme is applied properly, is to shut down and restart Sublime Text 2.**
 
 ## Entire Theme Displays Red
 
