@@ -29,3 +29,5 @@ In those cases, you will see red backgrounds for assets incorrectly interpreted 
 To correct this issue, you need to "force refresh" the theme. The simplest way to do that is to shut down Sublime Text and then restart it, which will work in most circumstances.
 
 If that still doesn't correct the asset references issue, another technique that will flush the theme is to deactivate, then reactivate the theme and restart Sublime.
+
+Finally, check that there is only one copy of the theme files and that they are in the correct location. Some users reporting rendering issues have found that there was an older copy of the theme either in their Packages/User folder or another location. Having this additional, older version was causing Sublime Text to load both theme copies and mix the rules together, causing odd visual results.
