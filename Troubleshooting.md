@@ -34,6 +34,20 @@ In those cases, you will see red backgrounds for assets incorrectly interpreted 
 
 > To correct this issue, you need to "force refresh" the theme. The simplest way to do that is to shut down Sublime Text and then restart it, which will work in most circumstances
 
+### Incorrectly declared theme
+
+Check to make sure that you have used the `"theme"` property for activating the theme in your `Sublime Text 2 -> Preferences -> Settings - User` file (or other configuration files), and not accidentally used the incorrect `"color_scheme"` property.
+
+Also ensure that you do not set your editors syntax highlighting colour scheme to use any of the themes internal colour scheme files. These files are referenced by the theme itself and should not be configured or referenced in your settings.
+
+The following declaration (in this case, for Soda Light) is the correct way to configure the theme:
+
+```
+{
+    "theme": "Soda Light.sublime-theme"
+}
+```
+
 ## Other potential issues
 
 Some users reporting rendering issues have found that there was an older copy of the theme either in their `Packages/User` folder or another location. Having this additional, older version was causing Sublime Text to load both theme copies and mix the rules together, causing odd visual results.
