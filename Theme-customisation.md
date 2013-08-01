@@ -8,7 +8,7 @@ This feature is very useful for tweaking a theme to suit your personal preferenc
 
 To begin customising an existing theme, create a new file in your `User` folder (located in the Sublime Text `Packages` directory) with the same name as the theme file you are extending.
 
-For example, to customise `Soda Dark`, create an empty file called `Soda Dark.sublime-theme` (or for Sublime Text 3 `Soda Dark 3.sublime-theme`) in your `User` folder.
+For example, to customise `Soda Dark`, create an empty file called `Soda Dark.sublime-theme` (or for Sublime Text 3 create an empty file called `Soda Dark 3.sublime-theme`) in your `User` folder.
 
 From this point, any valid theme rules you place in this file will automatically be applied by Sublime Text when the related theme is active.
 
