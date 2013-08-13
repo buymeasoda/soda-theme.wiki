@@ -6,7 +6,7 @@
 * Make sure you are using the correct theme file for your Sublime Text version (ST2 / ST3)
 * For manual installs, check the theme copied to the correct folder location
 
-## Theme Display Issues
+## Restart Sublime Text
 
 When you change or update your theme, Sublime Text does its best to dynamically load and apply the new theme. 
 
