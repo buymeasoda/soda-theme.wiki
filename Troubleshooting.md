@@ -10,7 +10,9 @@ If during this process, Sublime Text has trouble cleanly reloading assets or upd
 
 ## Theme Loading Failure
 
-A second area to check, is your `Ignore Packages` list in your `User Preferences` file. Sublime Text will move a package into this area temporarily when updating the package. In some scenarios, it will fail to move the package back out of the ignored list when the update is complete, causing the package to not be available for use.
+A second area to check is your `Ignore Packages` list in your `User Preferences` file.
+
+Sublime Text will move a package into this area temporarily when updating the package. In some scenarios, it will fail to move the package back out of the ignored list when the update is complete, causing the package to not be available for use.
 
 > Check that the theme is not in the ignored packages list
 
@@ -19,7 +21,6 @@ Open your User Preferences file `Sublime Text -> Preferences -> Settings - User`
 Example of incorrect settings:
 
 ```
-// Make sure the theme has not been added by Sublime Text into the ignored packages list
 "ignored_packages":
 [
 	"Theme - Soda"
