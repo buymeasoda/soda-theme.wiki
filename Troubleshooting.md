@@ -13,7 +13,7 @@ If that doesn't sort things out, try some of the troubleshooting steps below.
 * For manual installs check the theme was copied to the correct folder location
 * Check the Sublime Text console for errors when loading the theme
 * Confirm that you have only one copy of the theme installed
-* Make sure you are using the theme rule, not the color scheme rule to speficy the theme
+* Make sure you are using the theme configuration setting, not the colour scheme setting, to specify the theme
 
 ## What does a theme issue look like
 
