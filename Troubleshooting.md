@@ -53,7 +53,7 @@ Open your User Preferences file `Sublime Text -> Preferences -> Settings - User`
 
 ## Check for console errors
 
-If that doesn't work, a good debugging technique is to open the Sublime console `` CTRL + ` `` when loading or changing a theme and look for any errors. If Sublime can't find assets related to the theme, or there is another theme related issue, you may see useful output in the console that helps resolve the issue.
+Another good debugging technique is to open the Sublime console `` CTRL + ` `` when loading or changing a theme and look for any errors. If Sublime can't find assets related to the theme, or there is another theme related issue, you may see useful output in the console that helps resolve the issue.
 
 > Open the Sublime console with `` CTRL + ` `` and look for theme related asset loading errors
 
