@@ -8,6 +8,24 @@ If during this process, Sublime Text has trouble cleanly reloading assets or upd
 
 > After changing or updating a UI theme, a simple way to ensure the theme is applied properly, is to shut down and restart Sublime Text 2
 
+## Theme Loading Failure
+
+A second area to check, is your `Ignore Packages` list in your `User Preferences` file. Sublime Text will move a package into this area temporarily when updating the package. In some scenarios, it will fail to move the package back out of the ignored list when the update is complete, causing the package to not be available for use.
+
+> Check that the theme is not in the ignored packages list
+
+Open your User Preferences file `Sublime Text -> Preferences -> Settings - User`, and remove the entry for Soda Theme if one exists in the ignored packages array.
+
+Example of incorrect settings:
+
+```
+// Make sure the theme has not been added by Sublime Text into the ignored packages list
+"ignored_packages":
+[
+	"Theme - Soda"
+]
+```
+
 ## Working out the problem
 
 If that doesn't work, a good debugging technique is to open the Sublime console `` CTRL + ` `` when loading or changing a theme and look for any errors. If Sublime can't find assets related to the theme, or there is another theme related issue, you may see useful output in the console that helps resolve the issue.
@@ -36,7 +54,7 @@ In those cases, you will see red backgrounds for assets incorrectly interpreted 
 
 ### Incorrectly declared theme
 
-Check to make sure that you have used the `"theme"` property for activating the theme in your `Sublime Text 2 -> Preferences -> Settings - User` file (or other configuration files), and not accidentally used the incorrect `"color_scheme"` property.
+Check to make sure that you have used the `"theme"` property for activating the theme in your `Sublime Text -> Preferences -> Settings - User` file (or other configuration files), and not accidentally used the incorrect `"color_scheme"` property.
 
 Also ensure that you do not set your editors syntax highlighting colour scheme to use any of the themes internal colour scheme files. These files are referenced by the theme itself and should not be configured or referenced in your settings.
 
