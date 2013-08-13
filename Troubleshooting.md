@@ -15,9 +15,9 @@ If that doesn't sort things out, try some of the troubleshooting steps below.
 * Confirm that you have only one copy of the theme installed
 * Make sure you are using the theme rule, not the color scheme rule to speficy the theme
 
-## Examples of broken themes
+## What does a theme issue look like
 
-Below are some real examples of theme display issues that have been submitted to the issue tracker over time for Soda Theme. The majority of these issues were solved by restarting Sublime Text, or applying one of the other troubleshooting steps below on this wiki page.
+Below are some real examples of theme display issues that have been submitted to the issue tracker over time for Soda Theme.
 
 ![Broken theme](http://buymeasoda.github.com/soda-theme/images/dev/broken-theme.png)
 ![Theme issue examples](http://buymeasoda.github.com/soda-theme/images/dev/st-theme-issues.png?v=4)
