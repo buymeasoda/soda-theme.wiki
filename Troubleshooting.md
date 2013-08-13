@@ -4,8 +4,8 @@
 * Check the theme hasn't been added to the `ignored_packages` list
 * Confirm the theme name is correctly specified in your settings file
 * Make sure you are using the correct theme file for your Sublime Text version (ST2 / ST3)
-* For manual installs, check the theme copied to the correct folder location
-* Check the Sublime Text console when loading the theme for errors
+* For manual installs check the theme copied to the correct folder location
+* Check the Sublime Text console for errors when loading the theme
 
 ## Restart Sublime Text
 
@@ -40,7 +40,7 @@ If that doesn't work, a good debugging technique is to open the Sublime console 
 
 > Open the Sublime console with `` CTRL + ` `` and look for theme related asset loading errors
 
-### Incorrectly declared theme
+## Declare the Theme Correctly
 
 Check to make sure that you have used the `"theme"` property for activating the theme in your `Sublime Text -> Preferences -> Settings - User` file (or other configuration files), and not accidentally used the incorrect `"color_scheme"` property.
 
