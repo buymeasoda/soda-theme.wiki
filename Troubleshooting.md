@@ -1,14 +1,12 @@
-# Troubleshooting
-
 ## Theme Display Issues
 
 When you change or update your theme, Sublime Text does its best to dynamically load and apply the new theme. 
 
 If during this process, Sublime Text has trouble cleanly reloading assets or updating the UI parameters to the new theme settings, you may see visual rendering artefacts where theme backgrounds are not redrawn or updated correctly via the dynamic reload mechanism.
 
-> After changing or updating a UI theme, a simple way to ensure the theme is applied properly, is to shut down and restart Sublime Text 2
+> After changing or updating a UI theme, a simple way to ensure the theme is applied properly, is to shut down and restart Sublime Text
 
-## Theme Loading Failure
+## Check Ignored Packages
 
 A second area to check is your `Ignore Packages` list in your `User Preferences` file.
 
@@ -64,6 +62,14 @@ The following declaration (in this case, for Soda Light) is the correct way to c
 ```
 {
     "theme": "Soda Light.sublime-theme"
+}
+```
+
+For Sublime Text 3, the theme configuration is:
+
+```
+{
+    "theme": "Soda Light 3.sublime-theme"
 }
 ```
 
