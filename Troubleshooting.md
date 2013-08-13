@@ -1,3 +1,11 @@
+## Quick Tips For Theme Issues
+
+* Shutdown and restart Sublime Text
+* Check the theme hasn't been added to the `ignored_packages` list
+* Confirm the theme name is correctly specified in your settings file
+* Make sure you are using the correct theme file for your Sublime Text version (ST2 / ST3)
+* For manual installs, check the theme copied to the correct folder location
+
 ## Theme Display Issues
 
 When you change or update your theme, Sublime Text does its best to dynamically load and apply the new theme. 
