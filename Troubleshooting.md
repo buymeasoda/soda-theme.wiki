@@ -1,10 +1,10 @@
 ## Solving theme display problems
 
-The quickest way to solve most problems with theme display issues is to shut down and restart Sublime Text. 
+The quickest way to fix most theme display issues, is to shut down and restart Sublime Text. 
 
-If that doesn't sort things out, this page provides help and examples of some common theme related issues and their solutions.
+If that doesn't sort things out, try some of the troubleshooting steps below.
 
-## Quick tips For theme issues
+## Quick tips for theme issues
 
 * Shutdown and restart Sublime Text
 * Check the theme hasn't been added to the `ignored_packages` list
