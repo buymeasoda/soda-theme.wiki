@@ -18,7 +18,7 @@ Sublime Text will move a package into this area temporarily when updating the pa
 
 Open your User Preferences file `Sublime Text -> Preferences -> Settings - User`, and remove the entry for Soda Theme if one exists in the ignored packages array.
 
-Example of incorrect settings:
+**Example of incorrect settings**
 
 ```
 "ignored_packages":
