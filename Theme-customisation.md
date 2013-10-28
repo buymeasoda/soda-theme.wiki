@@ -1,5 +1,3 @@
-# Theme Customisation
-
 Sublime Text makes it easy to extend and customise an existing theme without the need to duplicate or modify the original theme files.
 
 This feature is very useful for tweaking a theme to suit your personal preferences or working style. User customised theme rules are separate from the base theme, reducing unnecessary maintenance or lost changes when upgrading the original theme.
