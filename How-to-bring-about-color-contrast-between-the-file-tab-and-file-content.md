@@ -1,0 +1,1 @@
+I went to Preference --> Color Scheme and all it offers it either dark or white background for the text. I want dark background but the tab white or any other color than black/grey. Basically want contrast for a black text background. Thanks 
